@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Abstract class (common for all branches)
+
 abstract class HeadBranch {
     private String name;
     private String bankId;
@@ -12,11 +12,11 @@ abstract class HeadBranch {
         this.balance = balance;
     }
 
-    // Abstract methods (must be implemented by child classes)
+  
     public abstract void deposit(double amount);
     public abstract void withdraw(double amount);
 
-    // Getters
+ 
     public String getName() {
         return name;
     }
@@ -29,13 +29,13 @@ abstract class HeadBranch {
         return balance;
     }
 
-    // Setter for balance (protected → only child can use)
+   
     protected void setBalance(double balance) {
         this.balance = balance;
     }
 }
 
-// Branch: Mothijheel
+
 class Mothijheel extends HeadBranch {
     public Mothijheel(String name, String bankId, double balance) {
         super(name, bankId, balance);
@@ -218,3 +218,4 @@ public class BankingSystem {
         }
     }
 }
+
